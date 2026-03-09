@@ -1,0 +1,5 @@
+Entity_ID,Entity_Name,Max_HitPoints,Attack_Power,Move_Speed,Shoot_Interval,Damage_Invincible_Time,Entity_Type
+0,Player,100,10,3,1,2,PlayerEntityType
+1,Scorchwing,50,6,1,1,2,EnemyEntityType
+2,Rimefang,60,8,1,1,2,EnemyEntityType
+3,MonarchProfound,100,10,1,1,2,BossEntityType
